@@ -75,9 +75,12 @@ RUN npm install --global gulp-cli
 RUN apt-get clean && rm -rf /var/lib/apt/lists/* /tmp/*
 
 # Install RVM and Ruby
-RUN curl -sSL https://rvm.io/mpapis.asc | gpg --import - \
-    && curl -sSL https://rvm.io/pkuczynski.asc | gpg --import - \
-    && curl -sSL https://get.rvm.io | bash -s stable \
+# Fetch the installer directly from upstream to avoid the get.rvm.io redirect.
+RUN curl -fsSL https://rvm.io/mpapis.asc | gpg --import - \
+    && curl -fsSL https://rvm.io/pkuczynski.asc | gpg --import - \
+    && curl -fsSL https://raw.githubusercontent.com/rvm/rvm/master/binscripts/rvm-installer -o /tmp/rvm-installer \
+    && bash /tmp/rvm-installer stable \
+    && rm /tmp/rvm-installer \
     && echo 'source /etc/profile.d/rvm.sh' >> /etc/bash.bashrc \
     && bash -lc "rvm install 3.3.5 && rvm use 3.3.5 --default && gem install bundler"
 

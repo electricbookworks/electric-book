@@ -82,6 +82,8 @@ This **publishes your latest PDF** to the canonicals repository as a release dow
 
 For this to work, the `gh` command-line tool needs to be signed in with write access to the canonicals repository (in a Codespace this is usually already set up). If it isn't available, the template keeps a local copy in the `_tests/pdf/canonical` folder instead and tells you how to publish it by hand.
 
+The `gh` command-line tool is installed automatically in new Codespaces.
+
 Only do this when you're sure the new PDF is the one you want to test against. Updating tells the template 'this is now correct'. If you update by mistake, you make the wrong PDF the reference, and later tests will trust it. When in doubt, open the PDF and check it first.
 
 ## 'Canonical PDF check failed'
