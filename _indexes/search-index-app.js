@@ -298,7 +298,7 @@ const store = [
     path: 'samples/es/00-04-copyright-page.html',
     title: 'Derechos – Muestras',
     description: 'Ejemplos de contenido',
-    content: 'Derechos Muestras © Arthur Attwell ISBN (Print): 1787155272 ISBN (Digital download): 1787155272 ISBN (Digital download): 1787155272 ISBN (Digital online): 1787155272 This work is licensed under a Creative Commons Attribution 4.0 International License. This means you are free to share (copy and redistribute the material in any medium or format) and adapt it (remix, transform, and build upon the material) for any purpose, even commercially, as long as you give appropriate credit, with a link to your source, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.'
+    content: 'Derechos Muestras © Arthur Attwell ISBN (Print): 1796978749 ISBN (Digital download): 1796978749 ISBN (Digital download): 1796978749 ISBN (Digital online): 1796978749 This work is licensed under a Creative Commons Attribution 4.0 International License. This means you are free to share (copy and redistribute the material in any medium or format) and adapt it (remix, transform, and build upon the material) for any purpose, even commercially, as long as you give appropriate credit, with a link to your source, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.'
   },
   {
     id: 43,
@@ -354,7 +354,7 @@ const store = [
     path: 'samples/fr/00-04-copyright-page.html',
     title: 'Droits – Échantillons',
     description: 'Exemples de contenu pour le livre électrique',
-    content: 'Droits Échantillons © Arthur Attwell ISBN (Print): 1787155272 ISBN (Digital download): 1787155272 ISBN (Digital download): 1787155272 ISBN (Digital online): 1787155272 This work is licensed under a Creative Commons Attribution 4.0 International License. This means you are free to share (copy and redistribute the material in any medium or format) and adapt it (remix, transform, and build upon the material) for any purpose, even commercially, as long as you give appropriate credit, with a link to your source, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.'
+    content: 'Droits Échantillons © Arthur Attwell ISBN (Print): 1796978749 ISBN (Digital download): 1796978749 ISBN (Digital download): 1796978749 ISBN (Digital online): 1796978749 This work is licensed under a Creative Commons Attribution 4.0 International License. This means you are free to share (copy and redistribute the material in any medium or format) and adapt it (remix, transform, and build upon the material) for any purpose, even commercially, as long as you give appropriate credit, with a link to your source, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.'
   },
   {
     id: 51,
