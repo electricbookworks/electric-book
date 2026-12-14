@@ -6,11 +6,15 @@ description: "Examples of maths, defined in TeX syntax, and then properly format
 
 ## Mathematics
 
+<!--index: MathJax -->
+
 Jekyll uses [MathJax](https://docs.mathjax.org/en/latest/), which the Electric Book workflow supports.
 
 {% if site.mathjax-enabled == true %}
 
 LaTeX-style maths via MathJax can be inline ($$E = mc^2$$) or displayed:
+
+<!--index: MathJax // examples of~ -->
 
 $$P_{t+1} - P_t=\frac{b+d}{s}(P_t-\overline{P})$$
 
@@ -26,6 +30,8 @@ $$
 \frac{P_{t+1}-\overline{P}}{ P_{t}-\overline{P}} &= R
 \end{align}
 $$
+
+<!--index: ~MathJax // examples of -->
 
 {% else %}
 

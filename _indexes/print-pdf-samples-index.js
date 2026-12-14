@@ -344,6 +344,32 @@ const ebIndexTargets = [
       range: '',
       filename: '02-02-figures.html'
     }
+  ],
+  [
+    {
+      entrySlug: 'mathjax',
+      entryText: 'MathJax',
+      entryTree: '["MathJax"]',
+      id: 'mathjax--iid-1',
+      range: '',
+      filename: '03-02-maths.html'
+    },
+    {
+      entrySlug: 'mathjax-examples-of',
+      entryText: 'MathJax // examples of',
+      entryTree: '["MathJax // examples of"]',
+      id: 'mathjax-examples-of--iid-1',
+      range: 'from',
+      filename: '03-02-maths.html'
+    },
+    {
+      entrySlug: 'mathjax-examples-of',
+      entryText: 'MathJax // examples of',
+      entryTree: '["MathJax // examples of"]',
+      id: 'mathjax-examples-of--iid-2',
+      range: 'to',
+      filename: '03-02-maths.html'
+    }
   ]
 ]
 
