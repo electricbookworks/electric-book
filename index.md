@@ -22,7 +22,7 @@ The Electric Book template is a code framework for producing **web books, ebooks
 %}
 
 {% include feature-box
-   text="Learn from [a book of examples](samples/index.html), with a partial [translation](samples/fr/)."
+   text="Learn from [a book of examples](samples/index.html), with a partial [translation](samples/fr/index.html)."
    image="cover.jpg"
    image-position="0 35%"
    link="samples/index.html"

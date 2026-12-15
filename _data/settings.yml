@@ -253,7 +253,7 @@ app:
   # Masthead
   # --------
   # What kind of header do you want in the masthead? Options:
-  # site-name, book-title, page-title, breadcrumbs
+  # project-name, book-title, page-title, breadcrumbs
   # If not set, book-title is default.
   # Note that breadcrumbs slows your Jekyll build significantly.
   masthead:
@@ -269,11 +269,41 @@ app:
   accordion-level: h3
   # Should opening a new section close the others?
   accordion-auto-close: false
+  # Enable annotation
+  # You can have annotation on for development and/or for live.
+  # Set each to either true or false
+  annotator:
+    development: false
+    live: false
+  # MathJax is activated in _config.yml. Further settings here.
+  # At `source` choose local (`local`) MathJax.js or the CDN (`cdn`).
+  mathjax:
+    source: cdn
+  # --------------
+  # SVG management
+  # --------------
+  # By default on the web, we'll inject SVG as img tags into the page
+  # so that you can control fonts and other SVG features with CSS.
+  # This works for figure and image includes, and any image with
+  # a 'inject-svg' class.
+  # If you use injected SVGs, make sure their styles are inline,
+  # or SVGs may end up 'sharing' styles for duplicated classes.
+  # Advanced: see font-switching options in assets/js/svg-management.js
+  # Set 'inject' to false to disable SVG injection.
+  svg:
+    inject: true
+  # -----------------
+  # Images management
+  # -----------------
+  images:
+    # Load images only when they come into view?
+    lazyload: true
   # -----------------
   # Bookmarks
   # -----------------
   bookmarks:
     enabled: true
+    note-max-length: 5000
     elements:
       include: '.content [id]'
       exclude: ''
@@ -310,7 +340,6 @@ app:
     jump-box-location: "mainHeading"
     # If you need to point the search form at a different URL,
     # add it here in full, e.g. "https://google.com/search"
-    # https://google.com/search
     search-url: ""
     # Set the parameter name to use for search URLs. Default is "query".
     # Google uses "q".
@@ -321,10 +350,32 @@ app:
     #   - name: "as_sitesearch"
     #     value: "electricbookworks.com"
   # --------------
+  # Monetization
+  # --------------
+  # If your book is going to use web monetization, add your
+  # ILP pointer here. See _docs/advanced/monetization.md 
+  # for more information about web monetization.
+  monetization:
+    enabled: false
+    ilp-pointer: ""
+  # --------------
   # Page tags and metadata
   # --------------
   page-tags:
     html-title-divider: " &ndash; "
+  # --------------
+  # SEO
+  # --------------
+  seo:
+    # Use 'noindex' here to prevent Google (etc.) from
+    # including your site in its search results.
+    # The 'live: index' option applies only to builds
+    # that use _config.live.yml. All default and other builds
+    # are 'development' builds. Set 'development: noindex'
+    # to prevent Google (etc.) from indexing those.
+    indexing:
+      development: index
+      live: index
 
 # ----------------------------------------------------------
 # External media settings
