@@ -16,6 +16,8 @@ yalc.lock
 
 # Installed from @electricbookworks/electric-book-modules
 _app
+_includes
+_sass
 _tools
 _webpack
 gulpfile.js
