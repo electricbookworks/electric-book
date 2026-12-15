@@ -8,8 +8,6 @@ _site/
 node_modules
 _tests/log*
 _data/secrets*
-_app/platforms
-_app/plugins
 _prince
 .DS_Store
 .vscode*
@@ -17,6 +15,7 @@ _prince
 yalc.lock
 
 # Installed from @electricbookworks/electric-book-modules
+_app
 _tools
 _webpack
 gulpfile.js
